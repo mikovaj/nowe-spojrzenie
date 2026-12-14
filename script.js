@@ -22,7 +22,6 @@ observer.observe(document.querySelector('main'));
 const drawings = {
   'avatar.png': '<circle cx="100" cy="57" r="32"/><path d="M37 145Q39 92 100 92T163 145Z"/><text x="100" y="131">MG</text>',
   'hvac-ai-hero.png': '<path d="M0 42H80V0M0 90H55V150M16 42V90M32 42V90M48 42V90M65 66H113L157 30M112 66L157 112M112 66H176"/><circle cx="157" cy="30" r="9"/><circle cx="157" cy="112" r="9"/><circle cx="176" cy="66" r="9"/>',
-  'sport-sketch.png': '<path d="M20 75H180M35 42h18v66H35ZM147 42h18v66h-18ZM54 32h17v86H54ZM129 32h17v86h-17Z"/>',
   'web-speed.png': '<path d="M30 110a70 70 0 0 1 140 0ZM100 98l47-43M45 75l10 5M100 40V55"/><circle cx="100" cy="98" r="7"/>'
 };
 for (const img of document.images) {
